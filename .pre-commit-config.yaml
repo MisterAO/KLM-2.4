@@ -1,0 +1,21 @@
+repos:
+  - repo: local
+    hooks:
+      - id: branch-guard
+        name: Block code commits on baseline branches
+        entry: python scripts/precommit_enforce_branch.py
+        language: system
+        pass_filenames: false
+
+      - id: twin-commit
+        name: Require docs when code changes
+        entry: python scripts/precommit_enforce_twin_commit.py
+        language: system
+        pass_filenames: false
+
+      - id: commit-msg-format
+        name: Enforce commit message format (code commits)
+        entry: python scripts/commit_msg_validate.py
+        language: system
+        stages: [commit-msg]
+        pass_filenames: true

@@ -1,0 +1,12 @@
+[
+  {
+    "task_id": "TASK-20260211-181322",
+    "agent_name": "opencode",
+    "task_description": "Test task",
+    "assigned_by": "TestUser",
+    "status": "pending",
+    "created_at": "2026-02-11T18:13:22.304057",
+    "completed_at": null,
+    "result": null
+  }
+]

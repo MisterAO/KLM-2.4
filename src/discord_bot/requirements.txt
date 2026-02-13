@@ -1,0 +1,19 @@
+# Discord Bot for KLM V2 - Requirements
+# Python 3.12+ recommended (Python 3.14 requires chromadb workaround)
+
+discord.py>=2.4.0
+python-dotenv>=1.0.0
+aiohttp>=3.9.0
+posthog>=3.0.0
+
+# Code quality (optional)
+black>=24.0.0
+ruff>=0.3.0
+
+# Testing (optional)
+pytest>=8.0.0
+
+# MARS Components (Week 1+ - Uncomment after Python 3.12 upgrade)
+# chromadb>=0.5.0
+# redis>=5.0.0
+# sentence-transformers>=3.0.0

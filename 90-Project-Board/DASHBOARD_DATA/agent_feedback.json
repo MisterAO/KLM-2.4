@@ -1,0 +1,13 @@
+[
+  {
+    "feedback_id": "FB-20260211-181322",
+    "agent_name": "opencode",
+    "user_id": "test123",
+    "original_message": "Test message",
+    "agent_response": "Test response",
+    "rating": 5,
+    "feedback_text": "Excellent!",
+    "timestamp": "2026-02-11T18:13:22.320459",
+    "tags": []
+  }
+]
